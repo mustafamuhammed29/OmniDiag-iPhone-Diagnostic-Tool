@@ -1,0 +1,6 @@
+{
+  "name": "OmniDiag iPhone Diagnostic Tool",
+  "description": "Windows desktop application simulation for iPhone diagnostic testing and fraud prevention via USB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
